@@ -1,0 +1,18 @@
+{
+  "name": "tic-tac-toe-server",
+  "version": "1.0.0",
+  "description": "server tic-tac-toe yang akan melayani aplikasi tic-tac-toe",
+  "license": "ISC",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "socket.io": "^4.8.3"
+  },
+  "devDependencies": {
+    "prettier": "^3.8.1"
+  }
+}
